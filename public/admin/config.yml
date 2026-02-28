@@ -1,9 +1,9 @@
 backend:
-  name: github
-  repo: gxanshu/astro-decap-cms-starter #replace with your githu repo
+  name: git-gateway
+  repo: izuhothe2nd/portfolio-site
   branch: main
-  squash_merges: true
-  open_authoring: true
+  identity_url: https://auth.decapbridge.com/sites/f96aefb6-bba9-4429-8965-9212c39ce005
+  gateway_url: https://gateway.decapbridge.com
 
 publish_mode: editorial_workflow
 media_folder: public/images
